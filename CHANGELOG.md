@@ -9,6 +9,26 @@ Entries before the extraction are in
 [Precursor's changelog](https://github.com/lrivallain/precursor/blob/main/CHANGELOG.md),
 where this plugin shipped as a built-in.
 
+## [2026.12.0] - 2026-12-22
+
+### Development
+
+- The frontend bundle test now ignores the `?v=` cache-busting query the host
+  appends to the bundle URL
+  ([#30](https://github.com/lrivallain/precursor-kanban/pull/30)).
+- Dependency bumps: pyjwt 2.15.0, pypdf, opentelemetry-api, mako 1.4.2,
+  certifi 2026.10.18 and the frontend minor/patch group
+  ([#13](https://github.com/lrivallain/precursor-kanban/pull/13),
+  [#18](https://github.com/lrivallain/precursor-kanban/pull/18),
+  [#20](https://github.com/lrivallain/precursor-kanban/pull/20),
+  [#21](https://github.com/lrivallain/precursor-kanban/pull/21),
+  [#22](https://github.com/lrivallain/precursor-kanban/pull/22),
+  [#23](https://github.com/lrivallain/precursor-kanban/pull/23),
+  [#24](https://github.com/lrivallain/precursor-kanban/pull/24),
+  [#25](https://github.com/lrivallain/precursor-kanban/pull/25),
+  [#27](https://github.com/lrivallain/precursor-kanban/pull/27),
+  [#28](https://github.com/lrivallain/precursor-kanban/pull/28)).
+
 ## [2026.10.0] - 2026-10-05
 
 ### Development
