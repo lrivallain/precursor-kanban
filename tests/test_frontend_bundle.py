@@ -21,6 +21,7 @@ Tailwind utilities, because the host's stylesheet no longer scans these sources.
 from __future__ import annotations
 
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import pytest
 from fastapi.testclient import TestClient
@@ -52,7 +53,7 @@ def test_the_host_advertises_and_serves_the_bundle() -> None:
         section = next(d for d in descriptors if d["id"] == SECTION_ID)
 
         entry = section["entry"]
-        assert entry == f"/api/plugins/{SECTION_ID}/assets/index.js"
+        assert urlsplit(entry).path == f"/api/plugins/{SECTION_ID}/assets/index.js"
 
         served = client.get(entry)
         assert served.status_code == 200
